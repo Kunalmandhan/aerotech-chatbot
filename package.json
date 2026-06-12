@@ -1,0 +1,17 @@
+{
+  "name": "technova-support-chatbot",
+  "version": "1.0.0",
+  "description": "AI Customer Support Chatbot for TechNova Electronics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
